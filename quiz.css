@@ -1,0 +1,163 @@
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    border-radius: 25px;
+    background: linear-gradient(
+        135deg,
+        #312E81,
+        #4C1D95,
+        #6D28D9,
+        #A21CAF,
+        #DB2777
+    );
+    h1{
+        color: red;
+        font-size: 45px;
+    }
+    p{
+        font-size: 27px;
+    }
+    background-attachment: fixed;
+}
+
+.optionButtons{
+    background-color: rgb(189, 227, 251);
+    height: 60px;
+    width: 480px;
+    margin-left: 10px;
+    font-size: 17px;
+    border-radius: 25px;
+
+}
+
+#container{
+    margin: 50px auto;
+    height: 700px;
+    width: 700px;
+    border-radius: 25px;
+    text-align: center;
+    background: #F8F2FF;
+    color: #5A189A;
+    border: 2px solid #C77DFF;
+    box-shadow: 0 12px 30px rgba(128,0,255,0.2);
+    line-height: 60px;
+    
+}
+.optionButtons:hover{
+    background-color: aliceblue;
+    width: 490px;
+}
+#btnA {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#btnA:hover {
+    background-color: #e68900;
+}
+
+
+/* Media QUERies */
+
+@media (max-width:768px){
+
+    #container{
+        padding:25px;
+    }
+
+    h1{
+        font-size:36px;
+    }
+
+    p{
+        font-size:22px;
+    }
+
+    #question{
+        font-size:24px;
+    }
+
+    .optionButtons{
+        font-size:17px;
+        padding:14px;
+    }
+
+    #btnA{
+        font-size:17px;
+    }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width:480px){
+
+    body{
+        padding:10px;
+    }
+
+    #container{
+        padding:18px;
+        border-radius:15px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    p{
+        font-size:18px;
+    }
+
+    #question{
+        font-size:20px;
+    }
+
+    .optionButtons{
+        font-size:15px;
+        padding:12px;
+    }
+
+    #score{
+        font-size:18px;
+    }
+
+    #btnA{
+        width:100%;
+        font-size:16px;
+        padding:12px;
+    }
+}
+
+/* ========================= */
+/* Very Small Devices */
+/* ========================= */
+
+@media (max-width:320px){
+
+    h1{
+        font-size:24px;
+    }
+
+    p{
+        font-size:16px;
+    }
+
+    #question{
+        font-size:18px;
+    }
+
+    .optionButtons{
+        font-size:14px;
+        padding:10px;
+    }
+}
