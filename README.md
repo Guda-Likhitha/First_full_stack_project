@@ -33,9 +33,8 @@ An interactive and responsive quiz application built using **HTML, CSS, and Java
 ```
 quiz/
 │── quiz.html
-│── style.css
-│── script.js
-│── assets/
+│── quiz.css
+│── quiz.js
 ```
 
 ## Learning Outcomes
@@ -59,6 +58,6 @@ This project helped strengthen my understanding of:
 
 ## Author
 
-Developed by **[Your Name]**
+Developed by GUDA LIKHITHA
 
 If you found this project useful, feel free to ⭐ the repository.
